@@ -1,0 +1,8 @@
+name: astrbot_plugin_body_status
+display_name: 身体状况
+desc: 按时间模拟生病和生理期，仅在状态有效时追加角色提示词。
+short_desc: 生病与生理期模拟，按轮注入状态提示词。
+version: v1.0.0
+author: sujinyi1
+repo: https://github.com/sujinyi1/astrbot_plugin_body_status
+astrbot_version: '>=4.9.2'
